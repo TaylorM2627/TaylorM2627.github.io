@@ -1,8 +1,7 @@
 title: Projects Portfolio # your name (or website title) here
 logo: "/images/logo.png?raw=true" # your photo (or logo) here
 description: > # your text below (remove <br> elements if you don't need line breaks)
-  Hi, my name is Taylor and I'm a final year mechanical engineering student! I have a minor in 
-  Aerospace engineering, and love all things aviation and space. I love tackling challenging problems
+  Hi, my name is Taylor and I'm a final year mechanical + aerospace engineering student! I love tackling challenging problems
   and learning new things. In my free time, I love to make art, graphic design, and enjoy various outdoor activites!
   <br><br>
   This is my projects portfolio and outlines a few of my favorite projects throughout my time in university! 
