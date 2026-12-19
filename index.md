@@ -3,7 +3,7 @@
 ---
 
 ### Projects
-Click on the project title to view details about each project!
+Click on the project title to view details about each project
 
 [Mako](/sample_page)
 * Large-scale, carbon-composite fixed-wing aircraft for engineering design team, Schulich Unmanned Aerial Vehicles
