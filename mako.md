@@ -22,5 +22,3 @@
 **Outcomes**
 - Mako flew one of the first & only successful maiden flights in SUAV’s history
 - Created a robust and reliable aircraft, suitable for the chosen missions
-
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
