@@ -2,32 +2,24 @@
 
 ---
 
-### Category Name 1 
+### Projects
+Click on the project title to view details about each project!
 
-[Project 1 Title](/sample_page)
+[Mako](/sample_page)
+* Large-scale, carbon-composite fixed-wing aircraft for engineering design team, Schulich Unmanned Aerial Vehicles
 <img src="images/dummy_thumbnail.jpg?raw=true"/>
 
 ---
-[Project 2 Title](/pdf/sample_presentation.pdf)
+[Hand-Launched RC Plane](/pdf/sample_presentation.pdf)
+* 3D-printed <250g hand-launched RC plane for aerodynamic design class
 <img src="images/dummy_thumbnail.jpg?raw=true"/>
 
 ---
-[Project 3 Title](http://example.com/)
+[Bi-copter and MATLAB Simulink Simulation](http://example.com/)
+* Bi-copter drone prototype and dynamic control loop simulation using MATLAB Simulink
 <img src="images/dummy_thumbnail.jpg?raw=true"/>
 
 ---
-
-### Category Name 2
-
-- [Project 1 Title](http://example.com/)
-- [Project 2 Title](http://example.com/)
-- [Project 3 Title](http://example.com/)
-- [Project 4 Title](http://example.com/)
-- [Project 5 Title](http://example.com/)
-
----
-
-
 
 
 ---
