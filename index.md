@@ -3,6 +3,8 @@
 ---
 
 ### Projects
+
+---
 Click on the project title to view details about each project!
 --- 
 
