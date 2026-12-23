@@ -1,31 +1,21 @@
-## This can be your internal website page / project page
+## Bi-copter
 
-**Project description:** Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+**Objectives**
+- Design a light-weight bi-copter UAV from scratch using pre-defined set of hardware (motors, flight controller)
+- Design and manufacture a single degree-of-freedom drone test rig
+- Determine a way to simulate the bi-copter design and determine proportional-integral-derivative (PID) values
 
-### 1. Suggest hypotheses about the causes of observed phenomena
+**Processes**
+- Sketched & brainstormed preliminary designs using the dimensions and wire lengths of the electronic components required on the drone
+- Researched 3D printing properties to ensure parts would be sufficiently strong for the application, while still being lightweight
+- Used SOLIDWORKS to create and iterate through several different designs, rapidly prototyping them by 3D printing
+- Designed a stationary drone test rig and procured necessary components
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. 
+**Outcomes**
+- Created, 3D printed, and fully assembled a complete drone frame
+- Successfully wired all components, ensuring functionality of the design via ground testing
+- Created a control loop using 3D model simulation in MATLAB Simulink, learning Simulink from scratch
+  - Allowed for different yaw, pitch, and roll inputs to test the response of the physical model and how different PID values would affect the drone dynamics
+  
 
-```javascript
-if (isAwesome){
-  return true
-}
-```
 
-### 2. Assess assumptions on which statistical inference will be based
-
-```javascript
-if (isAwesome){
-  return true
-}
-```
-
-### 3. Support the selection of appropriate statistical tools and techniques
-
-<img src="images/dummy_thumbnail.jpg?raw=true"/>
-
-### 4. Provide a basis for further data collection through surveys or experiments
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. 
-
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
