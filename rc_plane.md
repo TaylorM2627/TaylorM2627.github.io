@@ -23,3 +23,5 @@ The aim of the course was to create an aircraft capable of flying in a loop with
 - Successfully manufactured and assembled the design to completion, using foam board and 3D printing
 - Received feedback from the teaching assistants and professor that the design was highly likely to achieve flight
 - Obtained bonus marks for a demonstration of flight video
+
+<img src="images/RC_final.webp?raw=true"/>
