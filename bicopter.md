@@ -20,6 +20,8 @@ Throughout this project I learned several hands-on engineering skills and got to
 - Successfully wired all components, ensuring functionality of the design via ground testing
 - Created a control loop using 3D model simulation in MATLAB Simulink, learning Simulink from scratch
   - Allowed for different yaw, pitch, and roll inputs to test the response of the physical model and how different PID values would affect the drone dynamics
+ 
+<img src="images/PID.gif?raw=true"/>
   
 
 
