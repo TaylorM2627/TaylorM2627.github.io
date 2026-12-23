@@ -1,31 +1,16 @@
-## This can be your internal website page / project page
+## <250g RC Plane
 
-**Project description:** Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+**Objectives**
+- Create a <250g RC aircraft to be hand-launched, using a constrained list of materials, including foam board, lightweight PLA, and basic electronics
 
-### 1. Suggest hypotheses about the causes of observed phenomena
+**Processes**
+- Conducted preliminary hand calculations to determine approximate sizing, based on a low launch speed for hand throwing, and maximum mass allowed
+- Analysed various airfoils & wing geometry using aerodynamic calculations in Excel, to minimize mass and maximize lift for a low stall speed
+  - Determined optimal airfoil and wingspan choice for the hand-launch constraint
+- Conducted stability analysis using hand calculations
+- Verified all hand calculations with OpenVSP simulation
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. 
-
-```javascript
-if (isAwesome){
-  return true
-}
-```
-
-### 2. Assess assumptions on which statistical inference will be based
-
-```javascript
-if (isAwesome){
-  return true
-}
-```
-
-### 3. Support the selection of appropriate statistical tools and techniques
-
-<img src="images/dummy_thumbnail.jpg?raw=true"/>
-
-### 4. Provide a basis for further data collection through surveys or experiments
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. 
-
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
+**Outcomes**
+- Successfully manufactured and assembled the design to completion, using foam board and 3D printing
+- Received feedback from the teaching assistants and professor that the design was highly likely to achieve flight
+- Obtained bonus marks for a demonstration of flight video
