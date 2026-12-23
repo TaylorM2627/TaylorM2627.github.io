@@ -1,5 +1,9 @@
 ## <250g RC Plane
 
+This project was the course-long project for our 3rd year introduction to aerodynamics and aircraft design course. We were tasked with designing a <250g RC plane for a pre-defined set of hardware and materials. We had to use light-weight PLA or foamboard for the main materials. My main contributions to this project were the aerodynamic analyses to determine the wing planform and airfoil, as well as stability analysis to size the aircraft's tail. I used hand-calculations that we learned from the course, Excel, and OpenVSP simulation.
+
+The aim of the course was to create an aircraft capable of flying in a loop within a given test area. If any teams met the flight requirement, we'd be given bonus points. Ultimately, our first test flight resulted in failiure due to a structural flaw in the aircraft, and the wings snapped once it was tossed. Our second test flight, the aircraft's center of gravity was misplaced, and the plane nose-dived. However, we were able to rebuild the aircraft and demonstrate short, unpowered hand-launch tosses which indicated the viability of our design, and ultimately got us half of the bonus points we desired!
+
 **Objectives**
 - Create a <250g RC aircraft to be hand-launched, using a constrained list of materials, including foam board, lightweight PLA, and basic electronics
 
