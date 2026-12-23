@@ -1,5 +1,13 @@
 ## Mako
 
+This project was the largest project I have tackled in my time in engineering. I was the mechanical team lead on Schulich Unmanned Aerial Vehicles, and was tasked with leading the mechanical subteam through the design and manufacturing of a large-scale fixed-wing drone for the 2026 California Unmanned Aerial Systems Competition. I was responsible for leading all mechanical design and manufacturing of the aircraft, as well as ensuring integration with our other electrical, software, and geomatics subteams. 
+
+I led ~13 students through a six-month design cycle, managing our manufacturing and timlines. I oversaw technical decisions and work, the full aircraft assembly in computer-aided design software. Some of my main technical contributions include drag buildup calculations to determine and validate propulsion selection for our aircraft design, as this was something that the team had struggled with in previous designs. I also designed our fuselage skin shape and molds which were used for carbon-fiber layups.
+
+We designed through September 2025 to March 2026 and ultimately had our maiden flight in April 2026. While we had some hiccups along the way, our maiden flight was fully succesful and resulted in no damage or crash of the aircraft. This was one of the only successful maiden fixed-wing flights in SUAV's history, and we had many successful flights after. 
+
+The year ended with an unfortunate fluke-crash of the aircraft, unrelated to any part of the system design, resulting in it being totaled a few days before we were to fly out for the competition in June 2026. It sucked to see months of hard work go up in smoke.
+
 **Objectives**
 - Create a fixed-wing aircraft, suitable for the 2026 C-UASC competition
 - Baseline requirements were to create a UAV platform with the ability to perform a subset of missions:
