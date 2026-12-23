@@ -10,7 +10,7 @@ We designed through September 2025 to March 2026 and ultimately had our maiden f
 
 <img src="images/mako_landing.JPG?raw=true"/>
 
-I learned a lot, definitely made mistakes, and ultimately gained a lot of invaluable engineering and leadership experience along the way. 
+The final product ended up being a 2.5 m wingspan, ~12 kg fixed-wing UAV with approximately 13 minutes of flight time and 35 km of range. I learned a lot, definitely made mistakes, and ultimately gained a lot of invaluable engineering and leadership experience along the way. 
 
 **Objectives**
 - Create a fixed-wing aircraft, suitable for the 2026 C-UASC competition
