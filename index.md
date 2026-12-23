@@ -9,7 +9,7 @@ Click on the project title to view more details
 * Large-scale, carbon-composite fixed-wing aircraft for engineering design team, Schulich Unmanned Aerial Vehicles
 <img src="images/mako_preview.png?raw=true"/>
 
-### Skills
+**Skills**
 * Aerodynamic analysis
 * MS Excel
 * 3D printing
@@ -23,7 +23,7 @@ Click on the project title to view more details
 * 3D-printed <250g hand-launched RC plane for aerodynamic design class
 <img src="images/rc_preview.png?raw=true"/>
 
-### Skills
+**Skills**
 * Aerodynamic analysis
 * OpenVSP
 * MS Excel
@@ -34,7 +34,7 @@ Click on the project title to view more details
 * Bi-copter drone prototype and dynamic control loop simulation using MATLAB Simulink
 <img src="images/bicopter_preview.png?raw=true"/>
 
-### Skills
+**Skills**
 * ArduPilot, drone hardware (Pixhawk, telemetry, GPS, etc.)
 * MATLAB Simulink
 * PID control
