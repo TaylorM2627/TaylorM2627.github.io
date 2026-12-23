@@ -1,5 +1,9 @@
 ## Bi-copter
 
+This project was a 4-month summer research project I was involved in during my second year of engineering. I worked in the Intelligent Dynamics and Control Lab and was awarded the NSERC (Natural Sciences and Engineering Research Council of Canada) Undergraduate Student Research Award. I was tasked with the design of a bi-copter drone, as well as several sub-projects including a drone test rig, as well as a simulation of the drone design, using proportional-integral-derivative (PID) control systems.
+
+Throughout this project I learned several hands-on engineering skills and got to test and configure commercial drone hardware for the first time. I learned MATLAB Simulink as well as PID control systems and the basics of drone dynamics. While the finished design was not flown during our summer research, I learned a lot along the way, and the design was subsquently utilized for other projects afterwards!
+
 **Objectives**
 - Design a light-weight bi-copter UAV from scratch using pre-defined set of hardware (motors, flight controller)
 - Design and manufacture a single degree-of-freedom drone test rig
