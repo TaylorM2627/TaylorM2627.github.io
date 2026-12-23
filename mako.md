@@ -10,7 +10,7 @@ We designed through September 2025 to March 2026 and ultimately had our maiden f
 
 <img src="images/mako_landing.JPG?raw=true"/>
 
-The year ended with an unfortunate fluke-crash of the aircraft, unrelated to any part of the system design, resulting in it being totaled a few days before we were to fly out for the competition in June 2026. It sucked to see months of hard work go up in smoke. I learned a lot, definitely made mistakes, and ultimately gained a lot of invaluable engineering and leadership experience along the way. 
+I learned a lot, definitely made mistakes, and ultimately gained a lot of invaluable engineering and leadership experience along the way. 
 
 **Objectives**
 - Create a fixed-wing aircraft, suitable for the 2026 C-UASC competition
