@@ -4,6 +4,9 @@ This project was a 4-month summer research project I was involved in during my s
 
 Throughout this project I learned several hands-on engineering skills and got to test and configure commercial drone hardware for the first time. I learned MATLAB Simulink as well as PID control systems and the basics of drone dynamics. While the finished design was not flown during our summer research, I learned a lot along the way, and the design was subsquently utilized for other projects afterwards!
 
+<img src="images/PID.gif?raw=true"/>
+<img src="images/bicopter_assembled.png?raw=true"/>
+
 **Objectives**
 - Design a light-weight bi-copter UAV from scratch using pre-defined set of hardware (motors, flight controller)
 - Design and manufacture a single degree-of-freedom drone test rig
@@ -15,13 +18,15 @@ Throughout this project I learned several hands-on engineering skills and got to
 - Used SOLIDWORKS to create and iterate through several different designs, rapidly prototyping them by 3D printing
 - Designed a stationary drone test rig and procured necessary components
 
+<img src="images/bicopter_sketches.png?raw=true"/>
+
 **Outcomes**
 - Created, 3D printed, and fully assembled a complete drone frame
 - Successfully wired all components, ensuring functionality of the design via ground testing
 - Created a control loop using 3D model simulation in MATLAB Simulink, learning Simulink from scratch
   - Allowed for different yaw, pitch, and roll inputs to test the response of the physical model and how different PID values would affect the drone dynamics
  
-<img src="images/PID.gif?raw=true"/>
+
   
 
 
