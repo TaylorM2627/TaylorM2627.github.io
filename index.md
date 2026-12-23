@@ -15,7 +15,7 @@ Click on the project title to view more details
 * 3D printing
 * Composite Manufacturing
 * Project Planning
-* Leadership,
+* Leadership
 * Computer-aided design (SOLIDWORKS, Onshape)
 
 ---
