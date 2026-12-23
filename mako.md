@@ -10,7 +10,7 @@ We designed through September 2025 to March 2026 and ultimately had our maiden f
 
 <img src="images/mako_landing.JPG?raw=true"/>
 
-The final product ended up being a 2.5 m wingspan, ~12 kg fixed-wing UAV with approximately 13 minutes of flight time and 35 km of range. I learned a lot, definitely made mistakes, and ultimately gained a lot of invaluable engineering and leadership experience along the way. 
+The final product ended up being a 2.5 meters wingspan, ~12 kg fixed-wing UAV with approximately 13 minutes of flight time and 35 km of range, and a tight turn radius of ~30 meters. The final aircraft met or exceeded the mission requirements of a 10 minute flight time and 46 meter turn radius. Overall, I learned a lot, definitely made mistakes, but gained invaluable engineering and leadership experience along the way. 
 
 **Objectives**
 - Create a fixed-wing aircraft, suitable for the 2026 C-UASC competition
@@ -19,6 +19,8 @@ The final product ended up being a 2.5 m wingspan, ~12 kg fixed-wing UAV with ap
   - **Autonomous flight:** navigate a given set of waypoints autonomously
   - **Speed:** fly a given set of waypoints in the fastest amount of time
   - **Imaging:** detect targets on the ground using an onboard camera
+- Fly for at least 10 minutes (10 minutes maximum allowed per mission demonstration)
+- Fly with a turn radius <46 meters
 
 **Processes**
 - Led various subteams through the design of Mako, using our team’s previous aircraft Orca as a reference 
@@ -31,13 +33,11 @@ The final product ended up being a 2.5 m wingspan, ~12 kg fixed-wing UAV with ap
 - Refined existing CAD models from previous design, created new designs, and oversaw the creation of other various parts for the aircraft in CAD, giving a thumbs-up on new designs based on engineering principles 
 - Collaborated across the Electrical, Software, and Geomatics teams to ensure system validity for our requirements
 
-
 <img src="images/fuselage_mold.webp?raw=true"/>
 - Above image: Fuselage de-molding in progress
 
 <img src="images/painted_mako.webp?raw=true"/>
 - Above image: Mako after livery painting
-
 
 **Outcomes**
 - Mako flew one of the first & only successful maiden flights in SUAV’s history
